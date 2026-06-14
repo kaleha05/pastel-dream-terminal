@@ -1,0 +1,69 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 3,
+  "final_space": true,
+  "console_title_template": "{{ .Folder }}",
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#D4B8FF",
+          "template": "✿ "
+        },
+        {
+          "type": "session",
+          "style": "plain",
+          "foreground": "#FF9DB4",
+          "template": "{{ .UserName }}"
+        },
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#9A93B0",
+          "template": " in "
+        },
+        {
+          "type": "path",
+          "style": "plain",
+          "foreground": "#A8D5FF",
+          "properties": {
+            "style": "agnoster_short",
+            "max_depth": 2,
+            "home_icon": " ~"
+          },
+          "template": "{{ .Path }}"
+        },
+        {
+          "type": "git",
+          "style": "plain",
+          "foreground": "#B5E8C9",
+          "properties": {
+            "branch_icon": " ",
+            "fetch_status": true
+          },
+          "template": " on <#B5E8C9>{{ .HEAD }}</>{{ if or (.Working.Changed) (.Staging.Changed) }} <#FCE5A8>⁕</>{{ end }}{{ if gt .Behind 0 }} <#FF9DB4>↓{{ .Behind }}</>{{ end }}{{ if gt .Ahead 0 }} <#A0EDE6>↑{{ .Ahead }}</>{{ end }}"
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "status",
+          "style": "plain",
+          "foreground": "#FFB3D1",
+          "foreground_templates": [
+            "{{ if gt .Code 0 }}#FF6E8E{{ end }}"
+          ],
+          "template": "❯ "
+        }
+      ]
+    }
+  ]
+}
