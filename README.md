@@ -6,20 +6,6 @@ Soft rose, pink, lavender, baby blue, aqua, and mint accents glowing on a dark p
 
 ![Pastel Dream preview](preview.png)
 
-```
-. ✿ . ❀ .  ✿  .  ❀  . ✿ .  ❀  . ✿ .  ❀ . ✿ .
-
- _                       _   _
-| |_  ___ _  _   __ _  _| |_(_)___
-| ' \/ -_) || | / _| || |  _| / -_)   (◕ᴗ◕)
-|_||_\___|\_, | \__|\_,_|\__|_\___|
-          |__/
-
-. ❀ . ✿ .  ❀  .  ✿  . ❀ .  ✿  . ❀ .  ✿ . ❀ .
-
-✿ keya in  ~/Projects on  main ⁕
-❯
-```
 
 ## What's inside
 
