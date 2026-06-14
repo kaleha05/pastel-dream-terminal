@@ -4,6 +4,8 @@ A pretty, girly, pastel-on-dark terminal theme for **Windows Terminal** + **Oh M
 
 Soft rose, pink, lavender, baby blue, aqua, and mint accents glowing on a dark purple base — complete with a cute prompt and a "hey cutie" startup banner. 💗
 
+![Pastel Dream preview](preview.png)
+
 ```
 . ✿ . ❀ .  ✿  .  ❀  . ✿ .  ❀  . ✿ .  ❀ . ✿ .
 
